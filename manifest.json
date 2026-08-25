@@ -1,0 +1,10 @@
+{
+    "name": "Llave Inteligente y LALIGA",
+    "short_name": "Llave Arduino",
+    "description": "Proyecto escolar de llave inteligente con Arduino e información deportiva de LALIGA.",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#070b12",
+    "theme_color": "#00d9ff",
+    "lang": "es"
+}
